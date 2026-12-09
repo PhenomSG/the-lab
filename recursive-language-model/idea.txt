@@ -11,4 +11,27 @@ RLMs are an inference technique where:
     - how does it decide (a) or (b)?
 
 
+Language modles is pretrained (for now to understand)
+RLM is a Scaffold (exact sys that prompts llms to do things and manages context)
+handle long prompts (arbitrary length) using REPL
+
+components:
+1. context
+2. python REPL
+3. terminal
+4. LLM
+
+When should we use RLM?
+1. becoz of rlm properties it is less suseptible to context rot
+2. [claim]: Rlms can understand what text happened before the other in context, Rags cannot do that until you add positional code to the chunks
+
+why good?
+instead of attending to all token pairs in a huge input, the model target specific sections to load into context.
+    it can therefore reason over long distances by combining information from multiple different sections of the prompt.
+multi-step reasoning - many tasks are naturally recursive:multi-hop qa, codebase search,multi-doc summarization.
+    rlms natively match the multi-task structure, recursing exactly as deep as the problem requires.
+robust to noise - when 99% of input is irrelevant, recursive search avoids "attention dilution." a smart model load pasrts taht are most likely to give useful infomation
+composable results - subagent answers are not loaded directly into the LLM's context: they are returned within python REPL.the agent can choose either to peek into the results or directly use them as variables.
+arbitrary long outputs - rlms do not need to auto-regressively generate answers they can gen answers inside python variable
+
 
