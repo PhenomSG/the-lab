@@ -20,7 +20,7 @@ rlm = RLM(
 print(
     rlm.completion(
         "",
-        root_prompt="Print the first 100 powers of two, starting with 1, each on a newline.",
+        root_prompt="Print the first 10 powers of two, starting with 1, each on a newline.",
     ).response
 )
 print("HI")
