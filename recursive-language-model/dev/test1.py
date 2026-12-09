@@ -10,9 +10,9 @@ from rlm import RLM
 rlm = RLM(
     backend="gemini",
     backend_kwargs={
-        # gemini-3.8-flash from gemini.py is currently returning 503/504; swap back when available
-        "model_name": "gemini-3.6-flash",
-        "timeout": 30.0,    
+        # gemini-3.6-flash / 3.8-flash are returning 503/504 or empty turns; flash-lite is reliable
+        "model_name": "gemini-3.5-flash-lite",
+        "timeout": 60.0,
     },
     verbose=True,  # For printing to console with rich, disabled by default.
 )
