@@ -1,12 +1,18 @@
 # ignore the red line-> the package resides inside uv (to see: uv pip list)
+from pathlib import Path
+
+from dotenv import load_dotenv
+
+load_dotenv(Path(__file__).with_name(".env"))
+
 from rlm import RLM
 
 rlm = RLM(
-    backend="openai",
+    backend="gemini",
     backend_kwargs={
-        "model_name": "qwen3.5:4b",
-        "base_url": "http://localhost:11434/v1",
-        "api_key": "ollama",
+        # gemini-3.8-flash from gemini.py is currently returning 503/504; swap back when available
+        "model_name": "gemini-3.6-flash",
+        "timeout": 30.0,    
     },
     verbose=True,  # For printing to console with rich, disabled by default.
 )
