@@ -35,3 +35,10 @@ composable results - subagent answers are not loaded directly into the LLM's con
 arbitrary long outputs - rlms do not need to auto-regressively generate answers they can gen answers inside python variable
 
 
+link: https://medium.com/@comeback01/recursive-language-models-rlms-a-technical-deep-dive-into-the-infinite-context-paradigm-85b5b43373fc
+link: https://medium.com/@elisowski/recursive-language-models-what-they-are-why-they-matter-and-how-they-work-b6f6471831c7
+link: https://alexzhang13.github.io/blog/
+link: https://www.anthropic.com/research/effective-context-engineering-for-ai-agents
+link: https://www.youtube.com/watch?v=nxaVvvrezbY&t=674s
+
+
