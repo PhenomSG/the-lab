@@ -40,5 +40,5 @@ link: https://medium.com/@elisowski/recursive-language-models-what-they-are-why-
 link: https://alexzhang13.github.io/blog/
 link: https://www.anthropic.com/research/effective-context-engineering-for-ai-agents
 link: https://www.youtube.com/watch?v=nxaVvvrezbY&t=674s
-
+link: https://docs.google.com/presentation/d/1xKTx8jbpOmmfVrEIFpXs6gcMMTDL0sGdZzfcUzH4vs4/edit?usp=sharing
 
